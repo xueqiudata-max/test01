@@ -1,0 +1,18 @@
+charge_log表--用户充值表
+logtime  充值时间
+user_id  用户id
+money 充值金额 
+
+user_permission表--注册用户信息表
+logtime  注册时间
+uuid 用户id
+channel 注册渠道，格式是 广告平台名称_推广计划id_位置id_素材id
+is_first_charge 是否已经首冲,1:是，0:否
+qq 是否已经领取福利VIP,1:是，0:否
+ua 用户设备信息
+
+login_log表--用户登录表
+log_time  登录时间
+uuid 用户id
+ua 登录设备信息
+ip 登录ip
